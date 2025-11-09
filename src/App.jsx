@@ -4,7 +4,7 @@ import Login from './Login';
 
 // export const serverRoute = 'http://localhost:8080'
 // export const serverRoute = "https://salamh2-se-yrp7.onrender.com";
-export const serverRoute = "https://s-server-1.onrender.com";
+export const serverRoute = "https://slamh-se.onrender.com";
 export const token = localStorage.getItem('token')
 function App() {
   return (
